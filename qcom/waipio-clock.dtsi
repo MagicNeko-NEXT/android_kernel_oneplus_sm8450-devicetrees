@@ -165,6 +165,19 @@
 		#freq-domain-cells = <2>;
 	};
 
+	walt {
+		#address-cells = <1>;
+		#size-cells = <1>;
+		ranges;
+
+		qcom,walt-cpufreq-cycle-cntr@17d91000 {
+			compatible = "qcom,epss";
+			reg = <0x17d91000 0x1000>,
+			      <0x17d92000 0x1000>,
+			      <0x17d93000 0x1000>;
+		};
+	};
+
 	qcom,cpufreq-hw-debug {
 		compatible = "qcom,cpufreq-hw-epss-debug";
 		qcom,freq-hw-domain = <&cpufreq_hw 0>,
