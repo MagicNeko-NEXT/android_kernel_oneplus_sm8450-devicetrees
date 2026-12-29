@@ -54,6 +54,7 @@
 
 &pmk8350_adc_tm {
 	/delete-node/ pm8350_rear_tof_therm@4;
+	/delete-node/ pm8350b_wl_chg_therm@6;
 
 	pmr735a_pa3_therm@4 {
 		reg = <4>;
@@ -67,6 +68,7 @@
 
 	/delete-node/ tof-therm;
 	/delete-node/ pm8350_rear_tof_therm;
+	/delete-node/ wlc-therm;
 
 	pmr735a_pa3_usr {
 		polling-delay-passive = <0>;
