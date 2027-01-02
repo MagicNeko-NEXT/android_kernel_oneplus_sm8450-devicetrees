@@ -94,6 +94,7 @@
 
 				/* ofp config */
 				oplus,ofp-need-to-separate-backlight;
+				oplus,ofp-backlight-on-period = <2>;
 				oplus,ofp-hbm-on-period = <2>;
 
 				qcom,mdss-dsi-panel-read-register-open-command = [
@@ -324,6 +325,7 @@
 					15 00 00 40 00 00 02 B3 4F
 					15 00 00 40 00 00 02 FE 00
 					05 00 00 00 11 00 01 38
+					39 00 00 00 00 00 03 51 00 00
 				];
 				qcom,mdss-dsi-aod-hbm-on-command = [
 					/* AOD OFF */
@@ -362,8 +364,8 @@
 				];
 				qcom,mdss-dsi-hbm-on-command = [
 					/* HBM ON */
-					15 00 00 40 00 00 02 FE 00
-					39 00 00 00 00 00 03 51 0F FF
+					15 00 00 00 00 00 02 FE 00
+					39 00 00 00 09 00 03 51 0F FF
 				];
 				qcom,mdss-dsi-hbm-enter-switch-command = [
 					15 01 00 40 00 00 02 FE 00
@@ -523,6 +525,7 @@
 
 				/* ofp config */
 				oplus,ofp-need-to-separate-backlight;
+				oplus,ofp-backlight-on-period = <2>;
 				oplus,ofp-hbm-on-period = <2>;
 
 				qcom,mdss-dsi-panel-read-register-open-command = [
@@ -753,6 +756,7 @@
 					15 00 00 40 00 00 02 B3 4F
 					15 00 00 40 00 00 02 FE 00
 					05 00 00 00 11 00 01 38
+					39 00 00 00 00 00 03 51 00 00
 				];
 				qcom,mdss-dsi-aod-hbm-on-command = [
 					/* AOD OFF */
@@ -791,8 +795,8 @@
 				];
 				qcom,mdss-dsi-hbm-on-command = [
 					/* HBM ON */
-					15 00 00 40 00 00 02 FE 00
-					39 00 00 00 00 00 03 51 0F FF
+					15 00 00 00 00 00 02 FE 00
+					39 00 00 00 0C 00 03 51 0F FF
 				];
 				qcom,mdss-dsi-hbm-enter-switch-command = [
 					15 01 00 40 00 00 02 FE 00
@@ -952,6 +956,7 @@
 
 				/* ofp config */
 				oplus,ofp-need-to-separate-backlight;
+				oplus,ofp-backlight-on-period = <2>;
 				oplus,ofp-hbm-on-period = <2>;
 
 				qcom,mdss-dsi-panel-read-register-open-command = [
@@ -1182,6 +1187,7 @@
 					15 00 00 40 00 00 02 B3 4F
 					15 00 00 40 00 00 02 FE 00
 					05 00 00 00 11 00 01 38
+					39 00 00 00 00 00 03 51 00 00
 				];
 				qcom,mdss-dsi-aod-hbm-on-command = [
 					/* AOD OFF */
@@ -1220,8 +1226,8 @@
 				];
 				qcom,mdss-dsi-hbm-on-command = [
 					/* HBM ON */
-					15 00 00 40 00 00 02 FE 00
-					39 00 00 00 00 00 03 51 0F FF
+					15 00 00 00 00 00 02 FE 00
+					39 00 00 00 11 00 03 51 0F FF
 				];
 				qcom,mdss-dsi-hbm-enter-switch-command = [
 					15 01 00 40 00 00 02 FE 00
